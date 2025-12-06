@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pachal Jharana Protection Youth Club</title>
+
+  <!-- Google Font for Nepali (Devanagari) -->
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;700;900&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    :root{
+      --primary:#1463a8;
+      --accent:#d4af37; /* gold */
+      --muted:#6c757d;
+      --card-bg:#ffffff;
+      --radius:12px;
+      --max-width:1100px;
+    }
+
+    html,body{height:100%;}
+    body{
+      font-family: 'Noto Sans Devanagari', Arial, sans-serif;
+      background:#f4f6f8;
+      color:#222;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+    }
+
+  .navbar-logo 
+  {
+    height: 80px;
+     border-radius: 5px;
+     }
+    /* Scrolling marquee small & accessible */
+    .marquee{overflow:hidden;white-space:nowrap}
+    .marquee span{display:inline-block;padding-left:100%;animation:marquee 14s linear infinite}
+    @keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-100%)}}
+
+    /* Hero */
+    .hero-title{text-align:center;font-size:3rem;font-weight:900;animation:multiColorBlink 2s infinite;}@keyframes multiColorBlink{0%{color:#ff4757;}25%{color:#1e90ff;}50%{color:#2ed573;}75%{color:#ffa502;}100%{color:#ff4757;}}
+    @keyframes fadeBlink{0%,100%{opacity:1}50%{opacity:0.55}}
+    .hero{min-height:56vh;background-image:linear-gradient(rgba(6,16,35,0.45),rgba(6,16,35,0.45)),url('photo.jpg');background-size:cover;background-position:center;display:flex;align-items:center}
+    .hero .container{position:relative;z-index:2}
+    .hero h1{font-size:2.4rem;font-weight:900;color:#fff}
+    .hero p{color:#e6eefb;font-size:1.05rem}
+    .hero-cta{margin-top:1.25rem}
+
+    /* Cards */
+    .card-modern{border-radius:var(--radius);box-shadow:0 6px 20px rgba(20,96,150,0.08);border:0}
+
+    /* Gallery */
+    .gallery-img{height:220px;object-fit:cover;border-radius:10px}
+    .gallery-item{transition:transform .25s ease, box-shadow .25s ease}
+    .gallery-item:hover{transform:translateY(-6px);box-shadow:0 8px 30px rgba(11,35,71,0.12)}
+
+    /* Team */
+    .staff-member img,
+    .team-img{width:60px;height:60px;object-fit:cover;border-radius:50%}
+
+    /* Contact */ */
+    .contact-card{background:linear-gradient(180deg,#fff,#fbfdff);padding:22px;border-radius:12px}
+
+    /* Footer */
+    footer{background:#0b2340;color:#f1f5f9;padding:26px 0}
+
+    /* Responsive tweaks */
+    @media(min-width:992px){
+      .hero h1{font-size:3rem}
+      .hero p{font-size:1.15rem}
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm py-3">
+  <div class="container">
+    <a class="navbar-brand" href="#home">
+      <img src="logo.png" alt="Pachal Jharana Logo" class="navbar-logo logo-mixed">
+    </a>
+    
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="#home">गृहपृष्ठ</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">हाम्रो बारेमा</a></li>
+        <li class="nav-item"><a class="nav-link" href="#activities">गतिविधि</a></li>
+        <li class="nav-item"><a class="nav-link" href="#team">पदाधिकारी</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">सम्पर्क</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="home">
+  <div class="container text-center">
+    <div class="row align-items-center justify-content-center">
+      <div class="col-12">
+        <h1 class="hero-title" style="font-size: 3.5rem; font-weight: 900;">
+          पचालझरना संरक्षण युवा क्लब
+        </h1>
+        <h4 class="hero-subtitle" style="font-weight:700; margin-top:0.5rem; animation:multiColorBlink 2s infinite;">
+          पचालझरना गा.पा. ०३ कालीकाेट , नेपाल
+        </h4>
+      </div>
+    </div>
+  </div>
+</header>
+
+<style>
+  @keyframes multiColorBlink {
+    0% { color: #ff4757; }
+    25% { color: #1e90ff; }
+    50% { color: #2ed573; }
+    75% { color: #ffa502; }
+    100% { color: #ff4757; }
+  }
+
+  .hero-subtitle {
+    font-size: 1.5rem;
+    line-height: 1.3;
+    text-align: center;
+  }
+</style>
+
+
+<main class="py-5">
+  <div class="container" style="max-width:var(--max-width)">
+
+    <!-- ABOUT -->
+    <section id="about" class="mb-5">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-6">
+          <div class="card card-modern p-4">
+            <h2 class="mb-3">हाम्रो बारेमा</h2>
+            <p class="mb-3">पचालझरना संरक्षण युवा क्लब सुर्खेतमा केन्द्रीत एक सक्रिय सामुदायिक संस्था हो। हामी पचालझरनाको संरक्षण, सरसफाइ, पर्यटन प्रवर्द्धन, तथा युवा नेतृत्व विकासका लागि काम गर्छौं।</p>
+            <ul class="mb-3">
+              <li>स्थापना: २०६४ साल</li>
+              <li>उद्देश्य: स्थानीय पर्यावरण संरक्षण र युवा सशक्तिकरण</li>
+              <li>कार्यहरू: सरसफाइ, वृक्षारोपण, तालिम, जनचेतना</li>
+            </ul>
+            <a href="#activities" class="btn btn-outline-primary">हाम्रो परियोजनाहरू</a>
+          </div>
+        </div>
+        <div class="col-lg-6 text-center">
+          <img src="club.jpg" alt="Pachal Jharana" class="img-fluid rounded shadow-sm" style="max-height:360px;object-fit:cover">
+        </div>
+      </div>
+    </section>
+
+    <!-- ACTIVITIES / GALLERY -->
+    <section id="activities" class="mb-5">
+      <div class="d-flex justify-content-between align-items-center mb-3">
+        <h3 class="m-0">क्लबका गतिविधिहरू</h3>
+        <div class="marquee" style="max-width:420px"><span></span></div>
+      </div>
+
+      <div class="row g-3">
+        <!-- Gallery items -->
+        <div class="col-sm-6 col-md-4">
+          <div class="gallery-item card-modern p-2">
+            <img src="cleaning.jpg" alt="समुदाय सरसफाइ" class="gallery-img w-100 rounded">
+            <div class="mt-2">समुदाय सरसफाइ कार्यक्रम</div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-md-4">
+          <div class="gallery-item card-modern p-2">
+            <img src="1.jpg" alt="वृक्षारोपण" class="gallery-img w-100 rounded">
+            <div class="mt-2">वृक्षारोपण कार्यक्रम</div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-md-4">
+          <div class="gallery-item card-modern p-2">
+            <img src="meeting.jpg" alt="क्लब बैठक" class="gallery-img w-100 rounded">
+            <div class="mt-2">क्लब बैठक</div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-md-4">
+          <div class="gallery-item card-modern p-2">
+            <img src="event.jpg" alt="वार्षिक कार्यक्रम" class="gallery-img w-100 rounded">
+            <div class="mt-2">वार्षिक सामाजिक कार्यक्रम</div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-md-4">
+          <div class="gallery-item card-modern p-2">
+            <img src="4.jpg" alt="कौशल तालिम" class="gallery-img w-100 rounded">
+            <div class="mt-2">युवा कौशल विकास तालिम</div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-md-4">
+          <div class="gallery-item card-modern p-2">
+            <img src="program.jpg" alt="जनचेतना कार्यक्रम" class="gallery-img w-100 rounded">
+            <div class="mt-2">सामुदायिक जागरण कार्यक्रम</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEAM -->
+    <section id="team" class="mb-5">
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <h3>हाम्रा पदाधिकारी</h3>
+          <div class="mt-3">
+
+            <div class="d-flex align-items-center mb-3">
+              <img src="A.jpg" class="team-img me-3" alt="अध्यक्ष">
+              <div>
+                <div class="fw-bold">अध्यक्ष: एन बहादुर कार्की</div>
+                <div class="text-muted small">Contact: <a href="tel:+9779766208852">+977-9766208852</a></div>
+              </div>
+            </div>
+
+            <div class="d-flex align-items-center mb-3">
+              <img src="k.jpg" class="team-img me-3" alt="कोषाध्यक्ष">
+              <div>
+                <div class="fw-bold">कोषाध्यक्ष: कविता कठायत</div>
+                <div class="text-muted small">Contact: <a href="tel:+9779848024524">+977-9848024524</a></div>
+              </div>
+            </div>
+
+            <div class="d-flex align-items-center mb-3">
+              <img src="s.jpg" class="team-img me-3" alt="सचिव">
+              <div>
+                <div class="fw-bold">सचिव: सुर्दशन थापा</div>
+                <div class="text-muted small">Contact: <a href="tel:+9779864725385">+977-9864725385</a></div>
+              </div>
+            </div>
+
+            <button class="btn btn-sm btn-outline-primary" type="button" data-bs-toggle="collapse" data-bs-target="#moreMembers">अन्य पदाधिकारीहरू हेर्नुहोस्</button>
+
+<div class="collapse mt-3" id="moreMembers">
+  <!-- अध्यक्ष समिति -->
+  <div class="card card-modern p-3 mb-3">
+    <h5 class="mb-2">आर्थिक  समिति</h5>
+    <div class="d-flex align-items-center mb-2">
+      <img src="a.jpg" class="team-img me-3" alt="अध्यक्ष">
+      <div>
+        <div class="fw-bold">अध्यक्ष: एन बहादुर कार्की</div>
+        <div class="text-muted small">Contact: <a href="tel:+9779766208852">+977-9766208852</a></div>
+      </div>
+    </div>
+    <div class="d-flex align-items-center mb-2">
+      <img src="k.jpg" class="team-img me-3" alt="कोषाध्यक्ष">
+      <div>
+        <div class="fw-bold">कोषाध्यक्ष: कविता कठायत</div>
+        <div class="text-muted small">Contact: <a href="tel:+9779848024524">+977-9848024524</a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- आर्थिक व्यवस्थापन समिति -->
+  <div class="card card-modern p-3 mb-3">
+    <h5 class="mb-2">आर्थिक व्यवस्थापन समिति</h5>
+    <div class="d-flex align-items-center mb-2">
+      <img src="s.jpg" class="team-img me-3" alt="सचिव">
+      <div>
+        <div class="fw-bold">सचिव: सुर्दशन थापा</div>
+        <div class="text-muted small">Contact: <a href="tel:+9779864725385">+977-9864725385</a></div>
+      </div>
+    </div>
+    <div class="d-flex align-items-center mb-2">
+      <img src="chandra.jpg" class="team-img me-3" alt="सदस्य">
+      <div>
+        <div class="fw-bold">सदस्य: Chandra Bdr Chaudhary</div>
+        <div class="text-muted small">Contact: <a href="tel:+9779825591329">+977-9825591329</a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- कार्यक्रम व्यवस्थापन समिति -->
+  <div class="card card-modern p-3 mb-3">
+    <h5 class="mb-2">कार्यक्रम व्यवस्थापन समिति</h5>
+    <div class="d-flex align-items-center mb-2">
+      <img src="ram.jpg" class="team-img me-3" alt="सदस्य">
+      <div>
+        <div class="fw-bold">सदस्य: राम अधिकारी</div>
+        <div class="text-muted small">Contact: <a href="tel:+9779812345678">+977-9812345678</a></div>
+      </div>
+    </div>
+    <div class="d-flex align-items-center mb-2">
+      <img src="shyam.jpg" class="team-img me-3" alt="सदस्य">
+      <div>
+        <div class="fw-bold">सदस्य: श्याम विक</div>
+        <div class="text-muted small">Contact: <a href="tel:+9779812345679">+977-9812345679</a></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <h3>हामी किन जरूरी छौं?</h3>
+          <p>स्थानीय स्रोत र युवा सामर्थ्य प्रयोग गरी दीर्घकालीन संरक्षण र समुदाय उन्नति। हाम्रो लक्ष्य स्थानीय पर्यटन प्रवर्द्धन गर्दै रोजगारी र जागरुकता बढाउनु हो।</p>
+
+          <div class="row g-3 mt-2">
+            <div class="col-sm-6">
+              <div class="card card-modern p-3">
+                <div class="fw-bold">वृक्षारोपण</div>
+                <div class="small text-muted">समुदायसँग सहकार्य गरी वृक्षारोपण</div>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="card card-modern p-3">
+                <div class="fw-bold">सुरक्षात्मक सरसफाइ</div>
+                <div class="small text-muted">पचालझरनाको सरसफाइ र संरक्षण</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="mb-5">
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <div class="contact-card">
+            <h4 class="mb-3">सम्पर्क</h4>
+            <p class="mb-2"><i class="fa fa-map-marker-alt me-2"></i>ठेगाना: Pachaljharana Rural Municipality 03 Kalikot, Nepal</p>
+            <p class="mb-2"><i class="fa fa-phone me-2"></i>फोन: <a href="tel:+9779848024524">+977-9868915087</a> / <a href="tel:+9779766208852">+977-9766208852</a></p>
+            <p class="mb-3"><i class="fa fa-envelope me-2"></i>Email: <a href="mailto:pokharaabhushankendra@gmail.com">pachaljharanaprotectionyouthclub@gmail.com</a></p>
+
+            <form onsubmit="event.preventDefault();showThanks()">
+              <div class="mb-3">
+                <label class="form-label">नाम</label>
+                <input class="form-control" required placeholder="तपाईंको नाम">
+              </div>
+              <div class="mb-3">
+                <label class="form-label">ईमेल / फोन</label>
+                <input class="form-control" required placeholder="ईमेल वा फोन">
+              </div>
+              <div class="mb-3">
+                <label class="form-label">सन्देश</label>
+                <textarea class="form-control" rows="3" placeholder="सन्देश लेख्नुहोस्..." required></textarea>
+              </div>
+              <button class="btn btn-primary">पठाउनुहोस्</button>
+            </form>
+
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <h4>स्थान</h4>
+          <div class="ratio ratio-16x9 card-modern">
+            <!-- Replace the src of iframe with exact Google Maps embed link when ready -->
+            <iframe src="https://www.google.com/maps?q=Birendranagar+06,+Surkhet,+Nepal&output=embed" style="border:0;width:100%;height:100%;" allowfullscreen="" loading="lazy"></iframe>
+          </div>
+
+          <div class="mt-3 small text-muted">PAN/Fiscal and other business details can be shown here if required.</div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container text-center">
+    <div class="row align-items-center">
+      <div class="col-md-6 text-md-start mb-3 mb-md-0">
+        <strong>Kamal sunar </strong><br>
+        Pachaljharana Rural Municipality 03 Kalikot ,<br>Phone: 9868915087<br>
+      </div>
+      <div class="col-md-6 text-md-end small text-muted">&copy; <span id="year"></span> Pachal Jharana. All rights reserved.</div>
+    </div>
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  // set current year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // simple form feedback (no backend)
+  function showThanks(){
+    alert('तपाईंको सन्देश प्राप्त भयो — धन्यवाद!');
+  }
+</script>
+</body>
+</html>
